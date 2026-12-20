@@ -1,0 +1,22 @@
+#此工作流将构建一个Swift项目
+#有关更多信息，请参见:https://docs.github.com/en/actions/自动化构建和测试/构建和测试-swift
+
+名称:斯威夫特：斯威夫特
+
+开启::
+推送：推:
+分支:[“主”]
+拉动请求:
+分支[ "主" ]
+
+工作::
+构建：构建:
+
+运行于:macos-latestruns-onmacos-最新
+
+步骤：步骤:
+​- 用途:actions/checkout@v4uses: actions/checkout@v4
+-名称:建造name:建造
+运行：快速构建:快速构建 -v
+-名称:运行测试name:运行测试
+运行：快速测试
